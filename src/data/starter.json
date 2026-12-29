@@ -1,0 +1,7 @@
+{
+  "deck": { "id": "starter-example", "name": "Example deck" },
+  "cards": [
+    { "id": "starter-001", "front": "Hello, nice to meet you", "back": "Здравствуйте, приятно познакомиться" },
+    { "id": "starter-002", "front": "Where are you from?", "back": "Откуда вы?" }
+  ]
+}
